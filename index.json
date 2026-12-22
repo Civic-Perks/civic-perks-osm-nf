@@ -4,7 +4,7 @@
   "iso": "NF",
   "name": "Norfolk Island"
  },
- "at": "2026-12-09T21:19:09Z",
+ "at": "2026-12-22T04:05:29Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
@@ -13,12 +13,12 @@
   {
    "file": "places/part-0001.json",
    "count": 723,
-   "bytes": 50451,
+   "bytes": 50463,
    "south": -29.1364,
    "north": -28.9959
   }
  ],
- "bytes": 50451,
+ "bytes": 50463,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
@@ -29,15 +29,16 @@
    {
     "file": "cities/part-0001.json",
     "count": 19,
-    "bytes": 1575,
+    "bytes": 1587,
     "south": -29.1312,
     "north": -28.9959
    }
   ],
-  "bytes": 1575
+  "bytes": 1587
  },
  "repository": "civic-perks-osm-nf",
  "repositoryOf": 1,
  "repositoryIndex": 1,
+ "transport": null,
  "cells": 60
 }
